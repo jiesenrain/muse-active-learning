@@ -10,7 +10,7 @@ Muse 遇到卡点时先查记忆，没有适用方法就按需搜索。它会说
 
 也可以直接把这个仓库链接发给 Muse，让它自己安装：
 
-> 请安装这个 skill：https://github.com/shuo4476-ship-it/muse-active-learning ，并把 AGENTS-snippet.md 的规则写进全局 AGENTS.md
+> 请安装这个 skill：https://github.com/jiesenrain/muse-active-learning ，并把 AGENTS-snippet.md 的规则写进全局 AGENTS.md
 
 ## 目录结构
 
